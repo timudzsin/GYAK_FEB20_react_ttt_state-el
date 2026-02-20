@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Sixtyfour&display=swap");
+
+.Field {
+	background: linear-gradient(0deg, hsl(0, 0%, 6%), hsl(0, 0%, 10%));
+	border: 1.5px solid hsl(0, 0%, 30%);
+	border-top: 1.5px solid hsl(0, 0%, 60%);
+	border-radius: min(2vh, 2vw);
+
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+	user-select: none;
+
+	color: hsl(0, 0%, 95%);
+	font-size: min(20vh, 20vw);
+	font-family: "Sixtyfour", sans-serif;
+	font-optical-sizing: auto;
+	font-weight: 400;
+	font-style: normal;
+	font-variation-settings:
+		"BLED" 0,
+		"SCAN" 0;
+}
