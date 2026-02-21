@@ -5,5 +5,13 @@ import "./Field.css";
 export default function Field(props) {
 	const { setOorX } = useContext(TTTContext);
 
-	return <div className="Field">{props.fieldContent}</div>;
+	function onClick() {
+		setOorX(props.index);
+	}
+
+	return (
+		<div className="Field" onClick={onClick}>
+			{props.fieldContent}
+		</div>
+	);
 }

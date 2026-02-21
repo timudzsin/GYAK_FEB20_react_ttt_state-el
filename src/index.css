@@ -13,7 +13,7 @@
 
 body {
     background-color: hsl(0, 0%, 0%);
-    filter: blur(0.8px);
+    filter: blur(min(0.1vh, 0.1vw));
 	margin: 0;
 	-webkit-font-smoothing: antialiased;
 	-moz-osx-font-smoothing: grayscale;

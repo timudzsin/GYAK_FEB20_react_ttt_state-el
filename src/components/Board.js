@@ -9,7 +9,7 @@ export default function Items() {
 	return (
 		<div className="Board">
 			{fieldContentArray.map((fieldContent, index) => {
-				return <Field key={index} fieldContent={fieldContent}></Field>;
+				return <Field key={index} index={index} fieldContent={fieldContent}></Field>;
 			})}
 		</div>
 	);
